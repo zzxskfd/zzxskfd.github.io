@@ -4,3 +4,5 @@
 
 layout: home
 ---
+
+![LOGO](/assets/Amaz1ngGamesBanner.png)
